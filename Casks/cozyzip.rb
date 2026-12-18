@@ -1,6 +1,6 @@
 cask "cozyzip" do
-  version "1.0.10"
-  sha256 "c8ac5663ec39ae72b0a3fac08ed607051ea13fc84dce09092ac9a647b19577ca"
+  version "1.0.11"
+  sha256 "59460b729c655c3cdbc512e126916d41666700cf6bdb72f6e95d1f896f0daddc"
 
   url "https://cozymacapps.com/downloads/cozyzip/CozyZip-#{version}.dmg"
   name "CozyZip"
