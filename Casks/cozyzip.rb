@@ -1,6 +1,6 @@
 cask "cozyzip" do
-  version "1.0.11"
-  sha256 "59460b729c655c3cdbc512e126916d41666700cf6bdb72f6e95d1f896f0daddc"
+  version "1.1.0"
+  sha256 "f681973b6d8e0d67e1b5ea9045df9efbb6af3ad685ec680d5dfc5b0286b204c2"
 
   url "https://cozymacapps.com/downloads/cozyzip/CozyZip-#{version}.dmg"
   name "CozyZip"
@@ -13,8 +13,7 @@ cask "cozyzip" do
   end
 
   auto_updates true
-  depends_on arch: :arm64
-  depends_on macos: :tahoe
+  depends_on macos: ">= :sonoma"
 
   app "CozyZip.app"
   binary "#{appdir}/CozyZip.app/Contents/Helpers/cozyzip"
