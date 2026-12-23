@@ -1,6 +1,8 @@
-# CozyMacApps Homebrew tap
+# CozyMacApps (Cozy Mac Apps) — Homebrew Tap
 
-Homebrew casks for [CozyMacApps](https://cozymacapps.com).
+Official Homebrew casks for **[CozyMacApps (Cozy Mac Apps)](https://cozymacapps.com)** — calm, careful native macOS utilities built in Swift by two security engineers in Australia.
+
+## Install CozyZip
 
 ```bash
 brew tap cozymacappsorg/tap
@@ -10,7 +12,12 @@ brew install --cask cozyzip
 
 | Cask | App |
 |---|---|
-| `cozyzip` | [CozyZip](https://cozymacapps.com/cozyzip/): preview, extract and create archives safely. Installs the app and the `cozyzip` command-line tool. |
+| `cozyzip` | **[CozyZip for Mac](https://cozymacapps.com/cozyzip/)**: preview ZIP, RAR, 7z, TAR and 30+ archive formats before extracting, spot unexpected scripts with Safety Check, create AES-256 encrypted archives, and automate via Terminal CLI and 28 local MCP tools. |
+
+- **Download & checksums:** https://cozymacapps.com/cozyzip/download/
+- **Terminal & MCP docs:** https://cozymacapps.com/cozyzip/docs/
+- **Safety & privacy:** https://cozymacapps.com/safety/
+- **Compare Mac archive apps:** https://cozymacapps.com/compare/
 
 CozyZip updates itself through **Check for Updates…**, so `brew upgrade` leaves it alone unless you run `brew upgrade --greedy`. `brew uninstall --zap --cask cozyzip` also removes CozyZip's settings and caches; your licence, which is shared by every CozyMacApps app, stays.
 
